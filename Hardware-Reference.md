@@ -2,7 +2,7 @@ Full Cycle supports various types of sensors and wireless devices for monitoring
 
 A Basic starter hardware system would consist of a Raspberry pi.
 
-![Bitcoin Mining Controller Hardware](/images/FullCycle_Controller.png?raw=true "Bitcoin Mining Controller Hardware")
+![Bitcoin Mining Controller Hardware](https://github.com/dfoderick/fullcycle/blob/master/images/FullCycle_Controller.png?raw=true "Bitcoin Mining Controller Hardware")
   
 ### Raspberry Pi
 https://www.amazon.com/CanaKit-Raspberry-Complete-Starter-Kit/dp/B01C6Q2GSY
