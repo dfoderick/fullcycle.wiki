@@ -1,7 +1,3 @@
-# Full Cycle Mining
-An Open Source Cryptocurrency Mining Controller  
-Hardware reference  
-
 Full Cycle supports various types of sensors and wireless devices for monitoring the mining environment.  
 
 A Basic starter hardware system would consist of a Raspberry pi.  
