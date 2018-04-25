@@ -32,10 +32,3 @@ Optional: mouse and keyboard
 
 A SD Card reader is required for flashing the micro SD Card  
 
-For temperature and humidity sensor connect as below.
-
-[TODO:]
-
-The fully assembled system.
-
-[TODO:]
