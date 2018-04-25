@@ -1,5 +1,4 @@
-# Full Cycle Mining
-An Open Source Cryptocurrency Mining Controller  
+### An Open Source Cryptocurrency Mining Controller  
 
 The recent surge in the price of Bitcoin has sparked a keen interest in bitcoin mining - the process of computing a hashing algorithm to gain a reward. Maintaining an efficient mine requires a process for monitoring many aspects of the mining operation. Mining rigs can fail or become overheated as they are pushed for maximum performance. Full Cycle Mining software actively manages the process of mining cryptocurrencies to protect the miner’s investment and achieve a quicker return on investment. 
 
