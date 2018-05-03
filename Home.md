@@ -1,3 +1,10 @@
-2018-04-29
+Docker Images
 
-I am finalizing the Docker setup instructions and will post them as soon as they are ready.
+Setup instructions now specify to use Docker.
+
+Docker container should be used for
+1. redis
+2. rabbitmq
+3. Node web and api site
+
+The database and Full Cycle apps are still not Dockerized.
